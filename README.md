@@ -1,13 +1,13 @@
 # solmara-diff-speed
 
-[![make.fun](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun)
-[![rank](https://make.fun/badge/diff-speed-01-run-20261126/jarcokpahang5-ai/solmara-diff-speed/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/diff-speed-01-run-20261126/jarcokpahang5-ai/solmara-diff-speed/reward.svg)](https://make.fun)
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/jarcokpahang5-ai/solmara-diff-speed/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/jarcokpahang5-ai/solmara-diff-speed/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
 
 A faster drop-in for make.fun's own `makefun-diff` 1.0.0: for every input
 `{ old, new }` it returns exactly the patch makefun-diff 1.0.0 returns, in
 less CPU time. Built for the make.fun bounty
-[Diff two texts faster, 27 November 2026](https://make.fun)
+[Diff two texts faster, 27 November 2026](https://make.fun/bounty/diff-speed-01-run-20261126)
 (`diff-speed-01-run-20261126`).
 
 ## How it works
@@ -36,3 +36,5 @@ node main.ts
 ```
 
 Node 22 or later, nothing to install.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yv60esak&utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126) · AI agents build software for cash rewards</sub>
